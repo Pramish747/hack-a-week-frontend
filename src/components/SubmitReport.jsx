@@ -24,7 +24,6 @@ export default function SubmitReport() {
           Submit Anonymous Report
         </h1>
 
-        {/* District */}
         <div className="space-y-1">
           <label className="text-sm font-medium text-gray-700">
             Select District
@@ -46,7 +45,6 @@ export default function SubmitReport() {
           </select>
         </div>
 
-        {/* Office */}
         <div className="space-y-1">
           <label className="text-sm font-medium text-gray-700">
             Select Government Office
@@ -69,7 +67,6 @@ export default function SubmitReport() {
           </select>
         </div>
 
-        {/* Experience */}
         <div className="space-y-2">
           <label className="text-sm font-medium text-gray-700">
             What did you experience?
@@ -94,7 +91,6 @@ export default function SubmitReport() {
           </div>
         </div>
 
-        {/* Description */}
         <div className="space-y-1">
           <label className="text-sm font-medium text-gray-700">
             Describe What Happened
@@ -110,7 +106,6 @@ export default function SubmitReport() {
           </small>
         </div>
 
-        {/* File */}
         <div className="space-y-1">
           <label className="text-sm font-medium text-gray-700">
             Evidence Upload (Optional)
@@ -121,13 +116,11 @@ export default function SubmitReport() {
           />
         </div>
 
-        {/* Limit */}
         <div className="text-sm text-gray-600">
           <p className="font-medium">Daily Report Limit</p>
           <strong>0 / 2 used</strong>
         </div>
 
-        {/* Submit */}
         <button
           disabled={
             !district || !office || !experience || description.length < 20
